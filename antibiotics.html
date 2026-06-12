@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+المضادات الحيوية | صيدلية دكتور مصطفى دياب
+</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="container header-container">
+
+<div class="logo-box">
+
+<img src="images/logo.png">
+
+<div>
+
+<h2>صيدلية دكتور مصطفى دياب</h2>
+
+<p>المضادات الحيوية</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">الرئيسية</a></li>
+
+<li><a href="#products">المنتجات</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="categories">
+
+<div class="container">
+
+<h2 class="section-title">
+
+💊 المضادات الحيوية
+
+</h2>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="ابحث بالعربي أو الإنجليزي..."
+onkeyup="searchProducts()">
+
+</div>
+
+<div id="products"
+class="products-grid">
+
+<!-- Product -->
+
+<div class="product-card">
+
+<div class="badge">الأكثر مبيعاً</div>
+
+<img src="images/products/augmentin.jfif" >
+
+<div class="product-info">
+
+<h4>Augmentin </h4>
+
+<p class="price">110 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Augmentin 1g')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Product -->
+
+<div class="product-card">
+
+<img src="images/products/amoxil.jpg">
+
+<div class="product-info">
+
+<h4>Amoxil 500</h4>
+
+<p class="price">85 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Amoxil 500')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Product -->
+
+<div class="product-card">
+
+<img src="images/products/zethro max.jfif">
+
+<div class="product-info">
+
+<h4>Zithromax</h4>
+
+<p class="price">110 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Zithromax')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Product -->
+
+<div class="product-card">
+
+<img src="images/products/klacd.png">
+
+<div class="product-info">
+
+<h4>Klacid 1g</h4>
+
+<p class="price">145 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Klacid 1g')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Product -->
+
+<div class="product-card">
+
+<img src="images/products/Curam 1g.jfif">
+
+<div class="product-info">
+
+<h4>Curam 1g</h4>
+
+<p class="price">135 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Curam 1g')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Product -->
+
+<div class="product-card">
+
+<img src="images/products/suprax.jpg">
+
+<div class="product-info">
+
+<h4>Suprax</h4>
+
+<p class="price">160 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Suprax')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Modal -->
+
+<div id="orderModal" class="modal">
+
+<div class="modal-content">
+
+<h2>
+إتمام الطلب
+</h2>
+
+<input
+id="customerName"
+placeholder="الاسم بالكامل">
+
+<input
+id="customerPhone"
+placeholder="رقم الهاتف">
+
+<input
+id="customerAddress"
+placeholder="العنوان">
+
+<textarea
+id="customerNotes"
+placeholder="ملاحظات إضافية">
+</textarea>
+
+<input
+type="hidden"
+id="productName">
+
+<div class="modal-buttons">
+
+<button onclick="sendOrder()">
+
+إرسال الطلب
+
+</button>
+
+<button onclick="closeOrder()">
+
+إغلاق
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<a
+href="https://wa.me/201101589104"
+target="_blank"
+class="whatsapp-btn">
+
+💬
+
+</a>
+
+<footer>
+
+<p>
+
+© جميع الحقوق محفوظة
+صيدلية دكتور مصطفى دياب
+
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

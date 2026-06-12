@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+مستحضرات التجميل | صيدلية دكتور مصطفى دياب
+</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="container header-container">
+
+<div class="logo-box">
+
+<img src="images/logo.png" alt="logo">
+
+<div>
+
+<h2>صيدلية دكتور مصطفى دياب</h2>
+
+<p>مستحضرات التجميل</p>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">الرئيسية</a></li>
+
+<li><a href="#products">المنتجات</a></li>
+
+<li><a href="#contact">التواصل</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="categories">
+
+<div class="container">
+
+<h2 class="section-title">
+
+🧴 مستحضرات التجميل
+
+</h2>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="ابحث عن منتج تجميلي بالعربي أو الإنجليزي..."
+onkeyup="searchProducts()">
+
+</div>
+
+<!-- Products -->
+
+<div id="products" class="products-grid">
+
+<!-- Cetaphil -->
+
+<div class="product-card"
+data-search="cetaphil سيتافيل">
+
+<div class="badge">عرض</div>
+
+<img src="download.jfif">
+
+<div class="product-info">
+
+<h4>Cetaphil - سيتافيل</h4>
+
+<p class="price">220 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Cetaphil')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Nivea -->
+
+<div class="product-card"
+data-search="nivea نيفيا">
+
+<img src="nivea.jfif">
+
+<div class="product-info">
+
+<h4>Nivea Soft - نيفيا</h4>
+
+<p class="price">90 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Nivea Soft')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Bioderma -->
+
+<div class="product-card"
+data-search="bioderma بيوديرما">
+
+<img src="71vXHXDDGML.jpg">
+
+<div class="product-info">
+
+<h4>Bioderma - بيوديرما</h4>
+
+<p class="price">350 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Bioderma')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Garnier -->
+
+<div class="product-card"
+data-search="garnier جارنييه">
+
+<img src="Garnier Serum.jfif">
+
+<div class="product-info">
+
+<h4>Garnier Serum - جارنييه</h4>
+
+<p class="price">180 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Garnier Serum')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Eva -->
+
+<div class="product-card"
+data-search="eva ايفا">
+
+<img src="eva cream.jpg">
+
+<div class="product-info">
+
+<h4>Eva Cream - ايفا</h4>
+
+<p class="price">75 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Eva Cream')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+تواصل معنا
+</h2>
+
+<div class="contact-box">
+
+<p>📍 الجيزة - المعتمدية - سكة الحج علي - بجوار مسجد الهداية</p>
+
+<p>📞 01101589104</p>
+
+<p>🕘 من 9 صباحاً حتى 6 صباحاً</p>
+
+<a href="https://wa.me/201101589104"
+target="_blank"
+class="contact-whatsapp">
+
+💬 تواصل معنا عبر الواتساب
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Modal -->
+
+<div id="orderModal" class="modal">
+
+<div class="modal-content">
+
+<h2>إتمام الطلب</h2>
+
+<input id="customerName" placeholder="الاسم بالكامل">
+
+<input id="customerPhone" placeholder="رقم الهاتف">
+
+<input id="customerAddress" placeholder="العنوان">
+
+<textarea id="customerNotes" placeholder="ملاحظات إضافية"></textarea>
+
+<input type="hidden" id="productName">
+
+<div class="modal-buttons">
+
+<button onclick="sendOrder()">إرسال الطلب</button>
+
+<button onclick="closeOrder()">إغلاق</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- WhatsApp Button -->
+
+<a href="https://wa.me/201101589104"
+target="_blank"
+class="whatsapp-btn">
+💬
+</a>
+
+<footer>
+
+<p>
+© جميع الحقوق محفوظة - صيدلية دكتور مصطفى دياب
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

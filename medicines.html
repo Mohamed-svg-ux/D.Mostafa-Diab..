@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+الأدوية والبرشام | صيدلية دكتور مصطفى دياب
+</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="container header-container">
+
+<div class="logo-box">
+
+<img src="images/logo.png" alt="logo">
+
+<div>
+<h2>صيدلية دكتور مصطفى دياب</h2>
+<p>الأدوية والبرشام</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="index.html">الرئيسية</a></li>
+
+<li><a href="#products">المنتجات</a></li>
+
+<li><a href="#contact">التواصل</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="categories">
+
+<div class="container">
+
+<h2 class="section-title">
+
+💊 الأدوية والبرشام
+
+</h2>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="ابحث باسم الدواء بالعربي أو الإنجليزي..."
+onkeyup="searchProducts()">
+
+</div>
+
+<div id="products" class="products-grid">
+
+<!-- Panadol -->
+
+<div class="product-card"
+data-search="panadol بنادول">
+
+<div class="badge">الأكثر مبيعاً</div>
+
+<img src="panadol.png" alt="Panadol">
+
+<div class="product-info">
+
+<h4>Panadol Extra - بنادول اكسترا</h4>
+
+<p class="price">40 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Panadol Extra')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Brufen -->
+
+<div class="product-card"
+data-search="brufen بروفين">
+
+<img src="unnamed.png" alt="Brufen">
+
+<div class="product-info">
+
+<h4>Brufen 600 - بروفين</h4>
+
+<p class="price">55 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Brufen 600')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Cataflam -->
+
+<div class="product-card"
+data-search="cataflam كتافلام">
+
+<img src="cataflam.jfif" alt="Cataflam">
+
+<div class="product-info">
+
+<h4>Cataflam 50 - كتافلام</h4>
+
+<p class="price">65 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Cataflam 50')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Congestal -->
+
+<div class="product-card"
+data-search="congestal كونجستال">
+
+<img src="images.jfif" alt="Congestal">
+
+<div class="product-info">
+
+<h4>Congestal - كونجستال</h4>
+
+<p class="price">45 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Congestal')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Antinal -->
+
+<div class="product-card"
+data-search="antinal انتينال">
+
+<img src="antinal.jpg" alt="Antinal">
+
+<div class="product-info">
+
+<h4>Antinal - انتينال</h4>
+
+<p class="price">38 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Antinal')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Aspirin -->
+
+<div class="product-card"
+data-search="aspirin اسبرين">
+
+<img src="aspreen.jfif" alt="Aspirin">
+
+<div class="product-info">
+
+<h4>Aspirin - أسبرين</h4>
+
+<p class="price">35 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Aspirin')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Voltaren -->
+
+<div class="product-card"
+data-search="voltaren فولتارين">
+
+<img src="voktaren.jpg" alt="Voltaren">
+
+<div class="product-info">
+
+<h4>Voltaren - فولتارين</h4>
+
+<p class="price">70 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Voltaren')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Ketofan -->
+
+<div class="product-card"
+data-search="ketofan كيتوفان">
+
+<img src="ketofan.jfif" alt="Ketofan">
+
+<div class="product-info">
+
+<h4>Ketofan - كيتوفان</h4>
+
+<p class="price">50 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Ketofan')">
+
+اطلب الآن
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+
+تواصل معنا
+
+</h2>
+
+<div class="contact-box">
+
+<p>
+📍 الجيزة - المعتمدية - سكة الحج علي - بجوار مسجد الهداية
+</p>
+
+<p>
+📞 01101589104
+</p>
+
+<p>
+🕘 من 9 صباحاً حتى 6 صباحاً
+</p>
+
+<a
+href="https://wa.me/201101589104"
+target="_blank"
+class="contact-whatsapp">
+
+💬 تواصل معنا عبر الواتساب
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<div id="orderModal" class="modal">
+
+<div class="modal-content">
+
+<h2>
+إتمام الطلب
+</h2>
+
+<input
+id="customerName"
+placeholder="الاسم بالكامل">
+
+<input
+id="customerPhone"
+placeholder="رقم الهاتف">
+
+<input
+id="customerAddress"
+placeholder="العنوان">
+
+<textarea
+id="customerNotes"
+placeholder="ملاحظات إضافية">
+</textarea>
+
+<input
+type="hidden"
+id="productName">
+
+<div class="modal-buttons">
+
+<button onclick="sendOrder()">
+إرسال الطلب
+</button>
+
+<button onclick="closeOrder()">
+إغلاق
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<a
+href="https://wa.me/201101589104"
+target="_blank"
+class="whatsapp-btn">
+
+💬
+
+</a>
+
+<footer>
+
+<p>
+© جميع الحقوق محفوظة - صيدلية دكتور مصطفى دياب
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

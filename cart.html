@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>السلة | صيدلية دكتور مصطفى دياب</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+<div class="container header-container">
+
+<h2>🛒 سلة المشتريات</h2>
+
+<a href="index.html" class="more-btn">رجوع</a>
+
+</div>
+</header>
+
+<section class="categories">
+<div class="container">
+
+<div id="cartItems"></div>
+
+<h3 id="totalPrice"></h3>
+
+<button class="order-btn" onclick="checkoutAll()">
+إتمام الطلب
+</button>
+
+</div>
+</section>
+
+<script src="js/script.js"></script>
+
+<script>
+// عرض السلة
+function loadCart(){
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let container = document.getElementById("cartItems");
+
+let total = 0;
+
+container.innerHTML = "";
+
+cart.forEach((item,i)=>{
+
+container.innerHTML += `
+<div class="product-card">
+<h4>${item.name}</h4>
+<p>${item.price} جنيه</p>
+<button onclick="removeItem(${i})">حذف</button>
+</div>`;
+
+total += Number(item.price || 0);
+
+});
+
+document.getElementById("totalPrice").innerText =
+"الإجمالي: " + total + " جنيه";
+
+}
+
+function removeItem(i){
+
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cart.splice(i,1);
+
+localStorage.setItem("cart",JSON.stringify(cart));
+
+loadCart();
+
+}
+
+function checkoutAll(){
+
+alert("سيتم إرسال الطلب عبر الواتساب");
+
+}
+
+loadCart();
+</script>
+
+</body>
+</html>

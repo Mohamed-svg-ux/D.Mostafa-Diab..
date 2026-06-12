@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>صيدلية دكتور مصطفى دياب</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header class="header">
+
+<div class="container header-container">
+
+<div class="logo-box">
+
+<img src="images/الصيدليه.png" alt="logo">
+
+<div>
+<h2>صيدلية دكتور مصطفى دياب</h2>
+<p>صحتك أولويتنا</p>
+</div>
+
+</div>
+
+<nav>
+
+<ul class="nav-links">
+
+<li><a href="#">الرئيسية</a></li>
+
+<li><a href="#categories">الأقسام</a></li>
+
+<li><a href="#features">خدماتنا</a></li>
+
+<li><a href="#contact">تواصل معنا</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="container hero-content">
+
+<h1>
+كل ما تحتاجه من أدوية ومستحضرات طبية
+في مكان واحد
+</h1>
+
+<p>
+اطلب دوائك بسهولة وسيصلك في أسرع وقت
+</p>
+
+<a href="#categories" class="hero-btn">
+تصفح الأقسام
+</a>
+
+</div>
+
+</section>
+
+
+
+<!-- Features -->
+
+<section id="features" class="features">
+
+<div class="container">
+
+<h2 class="section-title">
+لماذا تختارنا؟
+</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+💊
+<h3>أدوية أصلية</h3>
+<p>منتجات معتمدة وموثوقة</p>
+</div>
+
+<div class="feature-card">
+🚚
+<h3>توصيل سريع</h3>
+<p>خدمة توصيل للمنازل</p>
+</div>
+
+<div class="feature-card">
+🩺
+<h3>خدمة عملاء</h3>
+<p>الرد على استفساراتكم</p>
+</div>
+
+<div class="feature-card">
+⏰
+<h3>ساعات عمل طويلة</h3>
+<p>من 9 صباحاً حتى 6 صباحاً</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Categories -->
+
+<section id="categories" class="categories">
+
+<div class="container">
+
+<h2 class="section-title">
+الأقسام الرئيسية
+</h2>
+
+<!-- المضادات الحيوية -->
+
+<div class="category-section">
+
+<div class="section-head">
+
+<h3>💊 المضادات الحيوية</h3>
+
+<a href="antibiotics.html" class="more-btn">
+عرض المزيد
+</a>
+
+</div>
+
+<div class="products-grid">
+
+<div class="product-card">
+
+<div class="badge">عرض</div>
+
+<img src="augmentin.jfif" alt="Augmentin- 1g-اوجمنتين">
+
+<div class="product-info">
+
+<h4>Augmentin 1g-اوجمنتين </h4>
+
+<p class="price">120 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Augmentin 1g-اوجمنتين 1 جرام')">
+اطلب الآن
+</button>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="amoxil.jpg" alt="Amoxil">
+
+<div class="product-info">
+
+<h4>Amoxil 1g</h4>
+
+<p class="price">85 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Amoxil 500')">
+اطلب الآن
+</button>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="zethro max.jfif" alt="Zithromax">
+
+<div class="product-info">
+
+<h4>Zithromax</h4>
+
+<p class="price">110 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Zithromax')">
+اطلب الآن
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- الأدوية -->
+
+<div class="category-section">
+
+<div class="section-head">
+
+<h3>💊 الأدوية والبرشام</h3>
+
+<a href="medicines.html" class="more-btn">
+عرض المزيد
+</a>
+
+</div>
+
+<div class="products-grid">
+
+<div class="product-card">
+
+<img src="panadol.png" alt="Panadol">
+
+<div class="product-info">
+
+<h4>Panadol Extra</h4>
+
+<p class="price">40 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Panadol Extra')">
+اطلب الآن
+</button>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="cataflam.jfif" alt="Cataflam">
+
+<div class="product-info">
+
+<h4>Cataflam</h4>
+
+<p class="price">65 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Cataflam')">
+اطلب الآن
+</button>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="unnamed.png" alt="Brufen">
+
+<div class="product-info">
+
+<h4>Brufen</h4>
+
+<p class="price">55 جنيه</p>
+
+<button class="order-btn"
+onclick="openOrder('Brufen')">
+اطلب الآن
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- التجميل -->
+
+<div class="category-section">
+
+<div class="section-head">
+
+<h3>🧴 مستحضرات التجميل</h3>
+
+<a href="cosmetics.html" class="more-btn">
+عرض المزيد
+</a>
+
+</div>
+
+<div class="products-grid">
+
+<div class="product-card">
+<img src="download.jfif">
+<div class="product-info">
+<h4>Cetaphil</h4>
+<p class="price">220 جنيه</p>
+<button class="order-btn"
+onclick="openOrder('Cetaphil')">
+اطلب الآن
+</button>
+</div>
+</div>
+
+<div class="product-card">
+<img src="nivea.jfif">
+<div class="product-info">
+<h4>Nivea Soft</h4>
+<p class="price">90 جنيه</p>
+<button class="order-btn"
+onclick="openOrder('Nivea Soft')">
+اطلب الآن
+</button>
+</div>
+</div>
+
+<div class="product-card">
+<img src="71vXHXDDGML.jpg">
+<div class="product-info">
+<h4>Bioderma</h4>
+<p class="price">350 جنيه</p>
+<button class="order-btn"
+onclick="openOrder('Bioderma')">
+اطلب الآن
+</button>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+تواصل معنا
+</h2>
+
+<div class="contact-box">
+
+<p>
+📍 الجيزة - المعتمدية - سكة الحج علي - بجوار مسجد الهداية
+</p>
+
+<p>
+📞 01101589104
+</p>
+
+<p>
+🕘 من 9 صباحاً حتى 6 صباحاً
+</p>
+
+</div>
+
+</div>
+<a
+href="https://wa.me/201101589104"
+target="_blank"
+class="contact-whatsapp">
+
+💬 تواصل معنا عبر الواتساب
+
+</a>
+
+</section>
+
+<!-- WhatsApp -->
+
+<a
+href="https://wa.me/201101589104"
+target="_blank"
+class="whatsapp-btn">
+💬
+</a>
+
+<!-- Order Modal -->
+
+<div id="orderModal" class="modal">
+
+<div class="modal-content">
+
+<h2>
+إتمام الطلب
+</h2>
+
+<input
+id="customerName"
+placeholder="الاسم بالكامل">
+
+<input
+id="customerPhone"
+placeholder="رقم الهاتف">
+
+<input
+id="customerAddress"
+placeholder="العنوان">
+
+<textarea
+id="customerNotes"
+placeholder="ملاحظات إضافية">
+</textarea>
+
+<input
+type="hidden"
+id="productName">
+
+<div class="modal-buttons">
+
+<button onclick="sendOrder()">
+إرسال الطلب
+</button>
+
+<button onclick="closeOrder()">
+إغلاق
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+© جميع الحقوق محفوظة - صيدلية دكتور مصطفى دياب
+
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
